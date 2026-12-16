@@ -15,6 +15,7 @@
 
 ## Blog
 
+- [Migrer d'ActiveCampaign vers GoHighLevel : le guide](https://mahefatech.com/blog/migrer-activecampaign-vers-gohighlevel/)
 - [GoHighLevel en marque blanche : le guide agences](https://mahefatech.com/blog/gohighlevel-marque-blanche/)
 - [Freelance ou agence web : comment choisir](https://mahefatech.com/blog/freelance-ou-agence-web/)
 - [Sauvegarde WordPress : la vôtre ne vous sauvera pas](https://mahefatech.com/blog/sauvegarde-site-wordpress/)

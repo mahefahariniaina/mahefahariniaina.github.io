@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Mesure d'audience chargée uniquement après consentement (RGPD) -->
+<script src="/assets/consent.js" defer></script>
+<title>Migrer d'ActiveCampaign vers GoHighLevel : le guide | Mahefa Tech</title>
+<meta name="description" content="Les contacts passent en CSV, les automatisations ne passent pas du tout. Le vrai plan de migration ActiveCampaign vers GoHighLevel, délivrabilité comprise.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Mahefa Tech">
+<link rel="canonical" href="https://mahefatech.com/blog/migrer-activecampaign-vers-gohighlevel/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mahefatech.com/blog/migrer-activecampaign-vers-gohighlevel/">
+<meta property="og:title" content="Migrer d'ActiveCampaign vers GoHighLevel : le guide">
+<meta property="og:description" content="Les contacts passent en CSV, les automatisations ne passent pas du tout. Le vrai plan de migration ActiveCampaign vers GoHighLevel, délivrabilité comprise.">
+<meta property="og:image" content="https://mahefatech.com/assets/img/og-image.jpg">
+<meta property="og:locale" content="fr_FR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Migrer d'ActiveCampaign vers GoHighLevel : le guide",
+      "description": "Les contacts passent en CSV, les automatisations ne passent pas du tout. Le vrai plan de migration ActiveCampaign vers GoHighLevel, délivrabilité comprise.",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "inLanguage": "fr",
+      "mainEntityOfPage": "https://mahefatech.com/blog/migrer-activecampaign-vers-gohighlevel/",
+      "image": "https://mahefatech.com/assets/img/og-image.jpg",
+      "author": {"@type": "Person", "@id": "https://mahefatech.com/#person", "name": "Mahefa", "url": "https://mahefatech.com/", "jobTitle": "Expert Freelance No-Code, WordPress et Automatisation", "worksFor": {"@id": "https://mahefatech.com/#organization"}},
+      "publisher": {"@type": "Organization", "@id": "https://mahefatech.com/#organization", "name": "Mahefa Tech", "url": "https://mahefatech.com/", "logo": {"@type": "ImageObject", "url": "https://mahefatech.com/assets/apple-touch-icon.png", "width": 180, "height": 180}}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://mahefatech.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mahefatech.com/blog/"},
+        {"@type": "ListItem", "position": 3, "name": "Migrer d'ActiveCampaign vers GoHighLevel : le guide", "item": "https://mahefatech.com/blog/migrer-activecampaign-vers-gohighlevel/"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Peut-on transférer automatiquement les automatisations d'ActiveCampaign vers GoHighLevel ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Aucun outil ne convertit les automatisations d'une plateforme à l'autre : chaque séquence, déclencheur et condition doit être reconstruit à la main dans le constructeur de workflows de GoHighLevel. Les contacts, eux, se transfèrent par export CSV. C'est la reconstruction des automatisations qui représente l'essentiel du travail, pas l'import de la base."}},
+        {"@type": "Question", "name": "Mes désabonnés risquent-ils de recevoir à nouveau mes e-mails ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, si la colonne de statut est mal associée au moment de l'import. C'est l'incident le plus courant et le plus coûteux : une personne désabonnée qui reçoit un nouveau message vous signale généralement comme indésirable plutôt que de se désinscrire une seconde fois, ce qui dégrade votre réputation d'expéditeur. Vérifiez une dizaine de cas réels avant le premier envoi."}},
+        {"@type": "Question", "name": "Faut-il résilier ActiveCampaign dès la bascule ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Gardez les deux comptes actifs le temps de comparer les exécutions et de confirmer que les workflows reconstruits se déclenchent correctement. L'ancien compte reste aussi votre seule archive de l'historique des interactions, qui ne se transfère pas. Basculez les points d'entrée un par un, et ne résiliez qu'une fois la nouvelle configuration validée."}}
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+
+<div class="cursor" id="cur"></div>
+<div class="cursor-ring" id="ring"></div>
+
+<nav id="nav">
+  <a href="/" class="nav-logo">
+    <svg class="nav-logo-svg" viewBox="132 50 96 130" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="180,58 228,85 228,138 180,165 132,138 132,85" fill="#0A2218" stroke="#00C49A" stroke-width="1.5"/>
+      <polygon points="180,58 228,85 228,138 180,165 132,138 132,85" fill="none" stroke="#A8EDCF" stroke-width="0.5" opacity="0.35"/>
+      <path d="M150,138 L150,85 L165,108 L180,92 L195,108 L210,85 L210,138" fill="none" stroke="#F5F0E8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="132" y1="111" x2="142" y2="111" stroke="#A8EDCF" stroke-width="1" opacity="0.5"/>
+      <line x1="228" y1="111" x2="218" y2="111" stroke="#A8EDCF" stroke-width="1" opacity="0.5"/>
+    </svg>
+    <div class="nav-logo-text">
+      <span class="nav-logo-name">MAHEFA <span style="color:var(--em)">TECH</span></span>
+      <span class="nav-logo-sub">Digital Expert</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/">Accueil</a></li>
+    <li class="nav-drop">
+      <a href="/#services">Services</a>
+      <div class="nav-drop-menu"><div class="ndm-box">
+        <a href="/services/automatisation-no-code/">Automatisation & Agents IA</a>
+        <a href="/services/go-high-level/">Go High Level & CRM</a>
+        <a href="/services/developpement-wordpress/">Développement WordPress</a>
+        <a href="/services/email-marketing/">Marketing &amp; Campagnes</a>
+        <a href="/services/integration-pixel-perfect/">Intégration Pixel-Perfect</a>
+        <a href="/services/chef-de-projet/">Chef de Projet</a>
+        <a href="/services/assistant-technique/">Assistant Technique &amp; Annotation IA</a>
+        <a href="/services/developpement-fullstack/">Développement Full Stack</a>
+      </div></div>
+    </li>
+    <li><a href="/#about">À propos</a></li>
+    <li><a href="/#testimonials">Témoignages</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/formation/">Formation</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="/#contact" class="nav-cta">Parlons-en ↗</a>
+    <button class="nav-burger" id="nav-burger" aria-label="Menu" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<section class="article-hero">
+  <div class="breadcrumb"><a href="/">Accueil</a><span class="sep">/</span><a href="/blog/">Blog</a><span class="sep">/</span><span style="color:var(--em);">GoHighLevel</span></div>
+  <div class="article-meta"><span class="cat">GoHighLevel</span><span>16 décembre 2026</span><span>7 min de lecture</span></div>
+  <h1 class="article-title">Migrer d'ActiveCampaign vers GoHighLevel sans casser votre base</h1>
+</section>
+
+<article class="article-body">
+  <p>Vos contacts passent d'ActiveCampaign à GoHighLevel en quelques minutes, par un simple export CSV. Vos automatisations, elles, ne se transfèrent pas du tout : aucun outil ne les convertit, et chacune doit être reconstruite à la main dans le constructeur de workflows. Toute la difficulté du projet tient dans cette asymétrie.</p>
+
+  <p>C'est aussi ce qui explique pourquoi tant de migrations se passent mal : on juge l'opération sur la partie facile. J'ai mené ce type de bascule, notamment une <a href="/blog/migrer-kajabi-vers-gohighlevel/">migration complète depuis Kajabi</a>, et j'administre des bases de plusieurs centaines de milliers de contacts. Les guides que vous trouverez sur le sujet s'arrêtent presque tous à l'import du fichier. Les vrais problèmes arrivent après.</p>
+
+  <h2>Ce qui se transfère, ce qui ne se transfère pas</h2>
+
+  <table>
+    <thead>
+      <tr><th>Élément</th><th>Transfert</th><th>Ce qu'il faut prévoir</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Contacts, champs personnalisés, tags</td><td>Par export CSV</td><td>Nettoyer le fichier avant import</td></tr>
+      <tr><td>Statuts de désabonnement</td><td>Par colonne du CSV</td><td>À vérifier manuellement, c'est critique</td></tr>
+      <tr><td>Automatisations et séquences</td><td>Aucun</td><td>Reconstruction intégrale à la main</td></tr>
+      <tr><td>Scoring et conditions</td><td>Aucun</td><td>À repenser, le modèle diffère</td></tr>
+      <tr><td>Modèles d'e-mails</td><td>Partiel</td><td>À reprendre dans l'éditeur GHL</td></tr>
+      <tr><td>Historique des interactions</td><td>Aucun</td><td>L'ancien compte reste la seule archive</td></tr>
+      <tr><td>Réputation d'expéditeur</td><td>Aucun</td><td>Le point le plus sous-estimé (voir plus bas)</td></tr>
+    </tbody>
+  </table>
+
+  <p>Retenez la dernière ligne. C'est celle qui fait échouer les migrations en apparence réussies.</p>
+
+  <h2>Listes et tags : un changement de modèle, pas une conversion</h2>
+
+  <p>ActiveCampaign fonctionne avec deux systèmes de segmentation en parallèle : les listes d'un côté, les tags de l'autre. GoHighLevel n'en a qu'un : les tags, à partir desquels vous construisez des listes dynamiques par conditions.</p>
+
+  <p>Conséquence directe : vos listes doivent devenir des tags. Un contact qui appartenait à trois listes se retrouve avec trois tags, et c'est la combinaison de ces tags qui reproduit vos segments. Ce n'est pas une conversion automatique, c'est une décision de modélisation à prendre avant l'import — parce que revenir dessus une fois les contacts chargés coûte beaucoup plus cher.</p>
+
+  <p>Un réflexe que j'applique systématiquement : ajouter un tag d'origine, du type <em>import-activecampaign</em> avec la date. Il ne sert à rien le premier jour, et il sauve tout le reste du projet. Dès qu'un doute apparaît — « ce contact vient-il de l'ancienne base ou s'est-il inscrit depuis ? » — vous avez la réponse en une recherche, et vous pouvez isoler ou supprimer l'ensemble d'un import raté sans toucher au reste.</p>
+
+  <h2>L'erreur la plus fréquente : tout reconstruire à l'identique</h2>
+
+  <p>Puisque les automatisations doivent être refaites une par une, la tentation est de les recopier fidèlement. C'est une erreur, et c'est aussi la meilleure occasion que vous aurez jamais de faire le ménage.</p>
+
+  <p>Avant de reconstruire quoi que ce soit, ouvrez les statistiques d'exécution de chaque automatisation dans l'ancien outil et posez trois questions : <strong>combien de contacts y sont entrés ces derniers mois ? quel résultat produit-elle réellement ? qui s'en apercevrait si elle n'existait plus ?</strong> Dans tous les comptes que j'ai repris, une part significative des automatisations ne tournait plus, doublonnait une autre, ou avait été créée pour une campagne terminée depuis longtemps.</p>
+
+  <p>Reconstruisez d'abord les trois ou quatre flux qui portent réellement votre activité : capture de prospect, relance, prise de rendez-vous, suivi client. Le reste attend d'avoir prouvé son utilité. Vous diviserez le travail et vous arriverez dans GoHighLevel avec un compte propre plutôt qu'avec vos anciens dossiers en désordre.</p>
+
+  <h2>Le piège que personne ne mentionne : votre délivrabilité repart de zéro</h2>
+
+  <p>Voilà le vrai sujet, celui qui transforme une migration réussie en catastrophe commerciale deux semaines plus tard.</p>
+
+  <p>Votre réputation d'expéditeur ne vous appartient pas : elle est attachée à l'infrastructure d'envoi. En changeant de plateforme, vous changez d'infrastructure. Pour les fournisseurs de messagerie, vous redevenez un inconnu — et un inconnu qui envoie soudainement des milliers de messages ressemble beaucoup à un spammeur.</p>
+
+  <p>Ce qu'il faut faire, dans cet ordre :</p>
+
+  <ul>
+    <li><strong>Reconfigurer l'authentification du domaine d'envoi</strong> dans le nouvel environnement. Les enregistrements qui validaient vos envois précédents ne couvrent pas la nouvelle plateforme.</li>
+    <li><strong>Monter en charge progressivement.</strong> On commence par les contacts les plus actifs, en petits volumes, et on augmente par paliers. Basculer la base entière dès le premier envoi est la façon la plus sûre de ruiner un domaine.</li>
+    <li><strong>Exclure les inactifs du démarrage.</strong> Un contact qui n'a rien ouvert depuis très longtemps ne vous apportera rien et pèsera sur vos statistiques au pire moment.</li>
+    <li><strong>Surveiller les retours</strong> pendant toute la montée en charge, pas seulement le premier jour.</li>
+  </ul>
+
+  <p>Si vous avez déjà connu des e-mails qui partent en spam sans raison apparente, mon article sur <a href="/blog/emails-en-spam-malgre-spf-dkim/">les vraies causes du spam malgré SPF et DKIM</a> détaille le mécanisme. Et si l'enjeu commercial est important, c'est exactement le genre de bascule que j'accompagne côté <a href="/services/email-marketing/">délivrabilité et campagnes</a>, parce qu'une base abîmée se répare beaucoup plus lentement qu'elle ne se casse.</p>
+
+  <h2>Le consentement doit survivre au transfert</h2>
+
+  <p>Les statuts de désabonnement figurent dans l'export, mais rien ne garantit qu'ils arrivent correctement de l'autre côté : une colonne mal associée au moment de l'import, et des personnes qui s'étaient désinscrites réapparaissent dans vos envois.</p>
+
+  <p>Les conséquences ne sont pas seulement réglementaires — même si elles le sont aussi, et le sujet relève directement de <a href="/blog/mise-en-conformite-rgpd-site-wordpress/">vos obligations de conformité</a>. Elles sont immédiates : quelqu'un qui s'était désabonné et qui reçoit à nouveau vos messages ne se désabonne pas une seconde fois, il vous signale comme indésirable. Quelques signalements suffisent à dégrader durablement votre réputation.</p>
+
+  <p>Contrôle non négociable avant le premier envoi : prenez une dizaine de contacts désabonnés dans l'ancien outil, retrouvez-les dans le nouveau, et vérifiez un par un que leur statut a suivi.</p>
+
+  <h2>La période de recouvrement et le risque de double envoi</h2>
+
+  <p>Ne résiliez pas l'ancien abonnement le jour de la bascule. Gardez les deux comptes actifs le temps de comparer les exécutions — c'est la seule façon de constater qu'un workflow reconstruit ne se déclenche pas quand il le devrait.</p>
+
+  <p>Mais cette prudence crée son propre risque : pendant cette période, <strong>vos formulaires peuvent encore alimenter l'ancien système</strong> pendant que le nouveau tourne déjà. Le client reçoit alors deux fois le même message de bienvenue. Avant d'activer quoi que ce soit dans GoHighLevel, recensez tous les points d'entrée — formulaires du site, pages de capture, intégrations, outils tiers — et décidez pour chacun à quel moment précis il bascule. C'est la partie que les checklists oublient, et c'est celle que vos clients remarquent.</p>
+
+  <h2>L'ordre dans lequel je procède</h2>
+
+  <ol>
+    <li><strong>Inventaire</strong> : lister les automatisations réellement actives, les points d'entrée et les intégrations. Rien ne commence avant.</li>
+    <li><strong>Décider du modèle de tags</strong> qui remplacera listes et tags, sur papier.</li>
+    <li><strong>Exporter et nettoyer</strong> : retirer les adresses invalides et les rebonds définitifs avant l'import, pas après.</li>
+    <li><strong>Importer un échantillon</strong> et vérifier champs, tags et statuts de désabonnement avant d'importer la totalité.</li>
+    <li><strong>Reconstruire les flux essentiels</strong> uniquement, et les tester avec de vraies adresses.</li>
+    <li><strong>Authentifier le domaine</strong> et démarrer la montée en charge sur les contacts actifs.</li>
+    <li><strong>Basculer les points d'entrée</strong> un par un, pas tous le même jour.</li>
+    <li><strong>Garder l'ancien compte</strong> en lecture le temps de valider, puis seulement résilier.</li>
+  </ol>
+
+  <h2>Quand il vaut mieux ne pas migrer</h2>
+
+  <p>Si ActiveCampaign couvre votre besoin et que votre irritation porte uniquement sur le prix, la migration ne se rentabilise pas : vous paierez en temps de reconstruction ce que vous croyiez économiser en abonnement. Le changement devient pertinent quand vous cherchez autre chose qu'un outil d'e-mailing — un CRM, des pipelines, des calendriers, des SMS, des pages de capture réunis au même endroit — ou quand vous gérez plusieurs clients et voulez industrialiser, cas que je détaille dans <a href="/blog/gohighlevel-marque-blanche/">l'article sur GoHighLevel en marque blanche</a>. Autrement dit, on ne migre pas pour quitter un outil, on migre pour en consolider plusieurs.</p>
+
+  <h2>FAQ</h2>
+
+  <h3>Peut-on transférer automatiquement les automatisations d'ActiveCampaign vers GoHighLevel ?</h3>
+  <p>Non. Aucun outil ne convertit les automatisations d'une plateforme à l'autre : chaque séquence, déclencheur et condition doit être reconstruit à la main dans le constructeur de workflows de GoHighLevel. Les contacts, eux, se transfèrent par export CSV. C'est la reconstruction des automatisations qui représente l'essentiel du travail, pas l'import de la base.</p>
+
+  <h3>Mes désabonnés risquent-ils de recevoir à nouveau mes e-mails ?</h3>
+  <p>Oui, si la colonne de statut est mal associée au moment de l'import. C'est l'incident le plus courant et le plus coûteux : une personne désabonnée qui reçoit un nouveau message vous signale généralement comme indésirable plutôt que de se désinscrire une seconde fois, ce qui dégrade votre réputation d'expéditeur. Vérifiez une dizaine de cas réels avant le premier envoi.</p>
+
+  <h3>Faut-il résilier ActiveCampaign dès la bascule ?</h3>
+  <p>Non. Gardez les deux comptes actifs le temps de comparer les exécutions et de confirmer que les workflows reconstruits se déclenchent correctement. L'ancien compte reste aussi votre seule archive de l'historique des interactions, qui ne se transfère pas. Basculez les points d'entrée un par un, et ne résiliez qu'une fois la nouvelle configuration validée.</p>
+
+  <div class="article-cta">
+    <div class="t">Une migration à faire sans interrompre vos campagnes ?</div>
+    <p>Je reprends l'inventaire, la reconstruction des workflows et la montée en charge des envois pour que votre base arrive intacte de l'autre côté. Le premier rendez-vous est gratuit — on étudie votre besoin ensemble.</p>
+    <a href="/?service=ghl#contact" class="btn-p">Démarrons votre projet ↗</a>
+  </div>
+
+  <div class="author-box">
+    <picture><source srcset="/assets/img/signature-logo.png" type="image/webp"><img src="/assets/img/signature-logo.png" alt="Mahefa Tech"></picture>
+    <div>
+      <div class="n">Mahefa Tech</div>
+      <p>Freelance expert No-Code, WordPress et Go High Level — 7 ans d'expérience, 100+ projets livrés pour des clients en France, au Canada et en Espagne.</p>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="foot-logo">
+    <svg width="28" height="26" viewBox="132 50 96 130" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="180,58 228,85 228,138 180,165 132,138 132,85" fill="#0A2218" stroke="#00C49A" stroke-width="1.5"/>
+      <path d="M150,138 L150,85 L165,108 L180,92 L195,108 L210,85 L210,138" fill="none" stroke="#F5F0E8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span class="foot-logo-name">MAHEFA <span>TECH</span></span>
+  </div>
+  <div class="foot-legal">
+    <a href="/mentions-legales/" data-fr="Mentions légales" data-en="Legal notice">Mentions légales</a>
+    <a href="/politique-confidentialite/" data-fr="Confidentialité" data-en="Privacy">Confidentialité</a>
+    <button type="button" onclick="mtOpenConsent()" data-fr="Cookies" data-en="Cookies">Cookies</button>
+  </div>
+  <span class="foot-copy">© 2026 Mahefa Tech</span>
+  <span class="foot-avail"><span class="dot-blink"></span><span>Disponible · Remote</span></span>
+</footer>
+
+<script src="/assets/main.js"></script>
+</body>
+</html>
