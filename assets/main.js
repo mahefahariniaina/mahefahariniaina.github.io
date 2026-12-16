@@ -56,13 +56,13 @@ function setLang(lang){
   // Hero lines
   if(!document.getElementById('hl1')) return;
   if(lang==='fr'){
-    document.getElementById('hl1').innerHTML=`SPÉCIALISTE`;
-    document.getElementById('hl2').innerHTML=`<span class="word-em">NO-CODE &amp; IA</span>`;
-    document.getElementById('hl3').innerHTML=`POUR VOUS.`;
+    document.getElementById('hl1').innerHTML=`VOTRE BRAS`;
+    document.getElementById('hl2').innerHTML=`<span class="word-em">TECHNIQUE</span>`;
+    document.getElementById('hl3').innerHTML=`AU QUOTIDIEN.`;
   } else {
-    document.getElementById('hl1').innerHTML=`NO-CODE &amp; AI`;
-    document.getElementById('hl2').innerHTML=`<span class="word-em">SPECIALIST</span>`;
-    document.getElementById('hl3').innerHTML=`FOR YOU.`;
+    document.getElementById('hl1').innerHTML=`YOUR <span class="word-em">TECH</span>`;
+    document.getElementById('hl2').innerHTML=`RIGHT HAND,`;
+    document.getElementById('hl3').innerHTML=`EVERY DAY.`;
   }
   // Contact title
   const ct=document.getElementById('contact-title');

@@ -1,16 +1,15 @@
 # Mahefa Tech
 
-> Spécialiste freelance No-code & IA. 7 ans d'expérience, 100+ projets livrés pour des clients en France, en Belgique, en Suisse, au Canada et en Espagne. Trois spécialités pour PME, entrepreneurs et agences : automatisations no-code, CRM et agents IA. Premier rendez-vous gratuit. Contact : contact@mahefatech.com
+> Spécialiste freelance No-code & IA, « votre bras technique au quotidien ». 7 ans d'expérience, 100+ projets livrés pour des clients en France, en Belgique, en Suisse, au Canada et en Espagne. Trois spécialités pour PME, entrepreneurs et agences : automatisation et agents IA, CRM, sites no-code. Premier rendez-vous gratuit. Contact : contact@mahefatech.com
 
 ## Spécialités
 
-- [Automatisation No-Code](https://mahefatech.com/services/automatisation-no-code/) : scénarios Zapier, Make et n8n, suppression des tâches répétitives et de la double saisie.
+- [Automatisation & Agents IA](https://mahefatech.com/services/automatisation-no-code/) : scénarios Zapier, Make et n8n, agents IA (OpenAI, Claude, Gemini) pour le support client, la prise de rendez-vous et la qualification de prospects ; suppression des tâches répétitives et de la double saisie.
 - [CRM & Go High Level](https://mahefatech.com/services/go-high-level/) : Go High Level, HubSpot, Zoho ; funnels, pipelines, campagnes email et SMS, délivrabilité, comptes agence en marque blanche, snapshots, migrations (Kajabi, ActiveCampaign).
-- [Agents IA](https://mahefatech.com/services/automatisation-no-code/#ia) : agents IA sur n8n (OpenAI, Claude, Gemini) pour le support client, la prise de rendez-vous et la qualification de prospects ; visibilité dans les réponses IA (GEO).
+- [Sites No-Code](https://mahefatech.com/services/developpement-wordpress/) : sites WordPress, Webflow et Elementor, e-commerce WooCommerce, intégration de maquettes Figma, sécurisation, maintenance.
 
-## Compétences complémentaires
+## Compétence complémentaire
 
-- [Sites WordPress & Webflow](https://mahefatech.com/services/developpement-wordpress/) : création et reprise de sites, intégration de maquettes Figma, sécurisation, maintenance.
 - [Développement sur mesure](https://mahefatech.com/services/developpement-fullstack/) : développements PHP/Laravel et full stack quand le no-code ne suffit plus.
 
 ## Blog
