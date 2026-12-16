@@ -1,17 +1,17 @@
 # Mahefa Tech
 
-> Freelance expert No-Code, WordPress et Go High Level. 7 ans d'expérience, 100+ projets livrés pour des clients en France, en Belgique, en Suisse, au Canada et en Espagne. Bras technique des agences et des petites entreprises : automatisation, CRM, sites et campagnes. Premier rendez-vous gratuit. Contact : contact@mahefatech.com
+> Spécialiste freelance No-code & IA. 7 ans d'expérience, 100+ projets livrés pour des clients en France, en Belgique, en Suisse, au Canada et en Espagne. Trois spécialités pour PME, entrepreneurs et agences : automatisations no-code, CRM et agents IA. Premier rendez-vous gratuit. Contact : contact@mahefatech.com
 
-## Services
+## Spécialités
 
-- [Automatisation & Agents IA](https://mahefatech.com/services/automatisation-no-code/) : scénarios Make, n8n et Zapier, agents IA de support, suppression des tâches répétitives et de la double saisie.
-- [Go High Level & CRM](https://mahefatech.com/services/go-high-level/) : setup GHL complet, funnels, membership, campagnes email et SMS, comptes agence multi-clients, snapshots, migration Kajabi.
-- [Développement WordPress](https://mahefatech.com/services/developpement-wordpress/) : création et reprise de sites, sécurisation, nettoyage de sites piratés, maintenance.
-- [Marketing & Campagnes](https://mahefatech.com/services/email-marketing/) : délivrabilité, séquences de vente, nurturing, gestion de grandes bases de contacts.
-- [Intégration Pixel-Perfect](https://mahefatech.com/services/integration-pixel-perfect/) : intégration fidèle de maquettes Figma en HTML/CSS ou WordPress.
-- [Chef de Projet](https://mahefatech.com/services/chef-de-projet/) : pilotage de projets web et de prestataires, en français comme en anglais.
-- [Assistant Technique & Annotation IA](https://mahefatech.com/services/assistant-technique/) : support technique récurrent et annotation de données pour l'IA.
-- [Développement Full Stack](https://mahefatech.com/services/developpement-fullstack/) : renfort d'équipe piloté sur des développements PHP/Laravel et full stack.
+- [Automatisation No-Code](https://mahefatech.com/services/automatisation-no-code/) : scénarios Zapier, Make et n8n, suppression des tâches répétitives et de la double saisie.
+- [CRM & Go High Level](https://mahefatech.com/services/go-high-level/) : Go High Level, HubSpot, Zoho ; funnels, pipelines, campagnes email et SMS, délivrabilité, comptes agence en marque blanche, snapshots, migrations (Kajabi, ActiveCampaign).
+- [Agents IA](https://mahefatech.com/services/automatisation-no-code/#ia) : agents IA sur n8n (OpenAI, Claude, Gemini) pour le support client, la prise de rendez-vous et la qualification de prospects ; visibilité dans les réponses IA (GEO).
+
+## Compétences complémentaires
+
+- [Sites WordPress & Webflow](https://mahefatech.com/services/developpement-wordpress/) : création et reprise de sites, intégration de maquettes Figma, sécurisation, maintenance.
+- [Développement sur mesure](https://mahefatech.com/services/developpement-fullstack/) : développements PHP/Laravel et full stack quand le no-code ne suffit plus.
 
 ## Blog
 
