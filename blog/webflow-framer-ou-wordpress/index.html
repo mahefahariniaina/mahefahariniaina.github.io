@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Mesure d'audience chargée uniquement après consentement (RGPD) -->
+<script src="/assets/consent.js" defer></script>
+<title>Webflow, Framer ou WordPress : lequel choisir ? | Mahefa Tech</title>
+<meta name="description" content="Webflow, Framer ou WordPress pour votre site vitrine ? Tableau de décision, entretien, SEO et ce que vous récupérez vraiment si vous changez d'outil.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Mahefa Tech">
+<link rel="canonical" href="https://mahefatech.com/blog/webflow-framer-ou-wordpress/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mahefatech.com/blog/webflow-framer-ou-wordpress/">
+<meta property="og:title" content="Webflow, Framer ou WordPress : lequel choisir ?">
+<meta property="og:description" content="Webflow, Framer ou WordPress pour votre site vitrine ? Tableau de décision, entretien, SEO et ce que vous récupérez vraiment si vous changez d'outil.">
+<meta property="og:image" content="https://mahefatech.com/assets/img/og-image.jpg">
+<meta property="og:locale" content="fr_FR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Webflow, Framer ou WordPress : lequel choisir ?",
+      "description": "Webflow, Framer ou WordPress pour votre site vitrine ? Tableau de décision, entretien, SEO et ce que vous récupérez vraiment si vous changez d'outil.",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "inLanguage": "fr",
+      "mainEntityOfPage": "https://mahefatech.com/blog/webflow-framer-ou-wordpress/",
+      "image": "https://mahefatech.com/assets/img/og-image.jpg",
+      "author": {"@type": "Person", "@id": "https://mahefatech.com/#person", "name": "Mahefa", "url": "https://mahefatech.com/", "jobTitle": "Expert Freelance No-Code, WordPress et Automatisation", "worksFor": {"@id": "https://mahefatech.com/#organization"}},
+      "publisher": {"@type": "Organization", "@id": "https://mahefatech.com/#organization", "name": "Mahefa Tech", "url": "https://mahefatech.com/", "logo": {"@type": "ImageObject", "url": "https://mahefatech.com/assets/apple-touch-icon.png", "width": 180, "height": 180}}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://mahefatech.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mahefatech.com/blog/"},
+        {"@type": "ListItem", "position": 3, "name": "Webflow, Framer ou WordPress : lequel choisir ?", "item": "https://mahefatech.com/blog/webflow-framer-ou-wordpress/"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Quel est le plus simple entre Webflow, Framer et WordPress ?", "acceptedAnswer": {"@type": "Answer", "text": "Framer est généralement le plus simple à prendre en main pour créer un petit site, car son éditeur ressemble à un outil de maquette. Webflow demande plus d'apprentissage, car il suit la logique du HTML et du CSS. WordPress est simple pour publier des textes, mais il demande un entretien régulier."}},
+        {"@type": "Question", "name": "Peut-on passer de Webflow ou Framer à WordPress plus tard ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, mais il s'agit d'une reconstruction plutôt que d'un transfert. Les textes et les images se récupèrent, tandis que la mise en page et les animations sont à refaire. Pour préserver le référencement, il faut conserver les mêmes adresses de pages ou mettre en place des redirections."}},
+        {"@type": "Question", "name": "WordPress est-il encore un bon choix en 2026 ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, WordPress reste un bon choix en 2026 pour les sites qui publient souvent, qui vendent en ligne ou qui doivent pouvoir changer d'hébergeur. Il l'est moins pour un petit site vitrine que personne n'entretiendra, car les mises à jour et les sauvegardes sont à la charge du propriétaire."}}
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+
+<div class="cursor" id="cur"></div>
+<div class="cursor-ring" id="ring"></div>
+
+<nav id="nav">
+  <a href="/" class="nav-logo">
+    <svg class="nav-logo-svg" viewBox="132 50 96 130" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="180,58 228,85 228,138 180,165 132,138 132,85" fill="#0A2218" stroke="#00C49A" stroke-width="1.5"/>
+      <polygon points="180,58 228,85 228,138 180,165 132,138 132,85" fill="none" stroke="#A8EDCF" stroke-width="0.5" opacity="0.35"/>
+      <path d="M150,138 L150,85 L165,108 L180,92 L195,108 L210,85 L210,138" fill="none" stroke="#F5F0E8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="132" y1="111" x2="142" y2="111" stroke="#A8EDCF" stroke-width="1" opacity="0.5"/>
+      <line x1="228" y1="111" x2="218" y2="111" stroke="#A8EDCF" stroke-width="1" opacity="0.5"/>
+    </svg>
+    <div class="nav-logo-text">
+      <span class="nav-logo-name">MAHEFA <span style="color:var(--em)">TECH</span></span>
+      <span class="nav-logo-sub">No-code &amp; IA</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/">Accueil</a></li>
+    <li class="nav-drop">
+      <a href="/#services">Services</a>
+      <div class="nav-drop-menu"><div class="ndm-box">
+        <a href="/services/automatisation-no-code/" data-fr="Automatisation &amp; Agents IA" data-en="Automation &amp; AI Agents">Automatisation &amp; Agents IA</a>
+        <a href="/services/go-high-level/" data-fr="CRM &amp; Go High Level" data-en="CRM &amp; Go High Level">CRM &amp; Go High Level</a>
+        <a href="/services/developpement-wordpress/" data-fr="Sites No-Code (WordPress, Webflow)" data-en="No-Code Websites (WordPress, Webflow)">Sites No-Code (WordPress, Webflow)</a>
+        <span style="display:block;margin:8px 0 2px;padding:6px 14px 0;border-top:1px solid var(--border);font-family:var(--mono);font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--slate);" data-fr="Je sais aussi" data-en="I also do">Je sais aussi</span>
+        <a href="/services/developpement-fullstack/" data-fr="Développement sur mesure" data-en="Custom development">Développement sur mesure</a>
+      </div></div>
+    </li>
+    <li><a href="/#about">À propos</a></li>
+    <li><a href="/#testimonials">Témoignages</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/formation/">Formation</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="/#contact" class="nav-cta">Parlons-en ↗</a>
+    <button class="nav-burger" id="nav-burger" aria-label="Menu" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<section class="article-hero">
+  <div class="breadcrumb"><a href="/">Accueil</a><span class="sep">/</span><a href="/blog/">Blog</a><span class="sep">/</span><span style="color:var(--em);">Sites No-Code</span></div>
+  <div class="article-meta"><span class="cat">Sites No-Code</span><span>23 décembre 2026</span><span>8 min de lecture</span></div>
+  <h1 class="article-title">Webflow, Framer ou WordPress : lequel choisir pour un site vitrine ?</h1>
+</section>
+
+<article class="article-body">
+  <p>Pour un site vitrine, choisissez WordPress si vous publiez régulièrement du contenu ou voulez pouvoir changer d'hébergeur, Webflow si vous voulez un design sur mesure et un contenu structuré sans gérer de serveur, et Framer pour un petit site très visuel à mettre en ligne simplement. Le critère qui départage les trois n'est pas le design, mais deux questions : qui modifiera le site après la livraison, et que récupérez-vous si vous quittez l'outil ?</p>
+
+  <p>La plupart des comparatifs francophones opposent Webflow à WordPress, laissent Framer de côté, et beaucoup sont écrits par des agences spécialisées dans l'un des deux outils. Chez Mahefa Tech, je travaille en no-code au quotidien et j'ai livré une dizaine de sites WordPress pour des agences : je connais donc bien les qualités de WordPress, et aussi ce qu'il coûte en entretien. Je n'ai aucun intérêt à vous vendre un outil plutôt qu'un autre, car un outil mal choisi finit toujours en problème à réparer.</p>
+
+  <h2>Trois outils, trois logiques différentes</h2>
+
+  <p>Avant de comparer des fonctions, il faut comprendre ce que vous achetez réellement.</p>
+
+  <ul>
+    <li><strong>WordPress</strong> est un logiciel libre que vous installez sur l'hébergement de votre choix. Avec un constructeur de pages comme Elementor, il s'utilise sans écrire de code. Vous possédez les fichiers et la base de données, et vous êtes responsable de leur entretien. Je parle ici de WordPress installé chez un hébergeur, pas de l'offre commerciale WordPress.com.</li>
+    <li><strong>Webflow</strong> est une plateforme en ligne qui réunit l'éditeur visuel, la gestion de contenu et l'hébergement. Sa logique est proche de celle du HTML et du CSS : c'est ce qui le rend précis, et c'est aussi ce qui le rend plus long à apprendre.</li>
+    <li><strong>Framer</strong> est aussi une plateforme tout-en-un, née du côté du design. Son éditeur ressemble à un outil de maquette comme Figma : on place, on anime, on publie.</li>
+  </ul>
+
+  <p>Autrement dit, WordPress est un bien que vous entretenez, tandis que Webflow et Framer sont des services auxquels vous êtes abonné. Aucun des deux modèles n'est meilleur en soi, mais ils n'engagent pas aux mêmes choses.</p>
+
+  <h2>Webflow, Framer ou WordPress : le tableau de décision</h2>
+
+  <p>Voici les critères qui comptent pour un site vitrine, tels qu'ils se présentent en décembre 2026.</p>
+
+  <table>
+    <thead>
+      <tr><th>Critère</th><th>WordPress</th><th>Webflow</th><th>Framer</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Idéal pour</td><td>Site qui publie et évolue</td><td>Vitrine sur mesure avec contenu structuré</td><td>Petit site visuel, page de lancement</td></tr>
+      <tr><td>Modifier un texte soi-même</td><td>Simple si le site est bien construit</td><td>Simple une fois le contenu structuré</td><td>Simple, directement sur la page</td></tr>
+      <tr><td>Blog et contenu en volume</td><td>Point fort historique</td><td>Bon, dans les limites de l'abonnement</td><td>Correct pour un blog modeste</td></tr>
+      <tr><td>Animations</td><td>Possibles, souvent via des extensions</td><td>Très poussées</td><td>Très poussées et rapides à créer</td></tr>
+      <tr><td>Vente en ligne</td><td>WooCommerce, très complet</td><td>Module intégré</td><td>Via un service externe comme Shopify</td></tr>
+      <tr><td>Mises à jour et sécurité</td><td>À votre charge</td><td>Gérées par la plateforme</td><td>Gérées par la plateforme</td></tr>
+      <tr><td>Changer d'hébergeur</td><td>Oui, avec tout le site</td><td>Partiellement</td><td>Non prévu par l'éditeur</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Question n° 1 : qui modifiera le site après la livraison ?</h2>
+
+  <p>C'est la question que je pose en premier, et celle à laquelle on répond le plus souvent trop vite. Un site vitrine vit : un horaire change, un service s'ajoute, une personne quitte l'équipe. Si chaque correction passe par un prestataire, le site finit par ne plus être à jour.</p>
+
+  <p><strong>Une personne non technique, de temps en temps.</strong> Les trois outils conviennent, à condition que le site soit préparé pour cela. Un WordPress où chaque bloc de texte se trouve dans une mise en page fragile est pénible à modifier ; un Webflow dont les contenus répétés n'ont pas été rangés dans le CMS l'est tout autant. La qualité de la construction compte davantage que la marque de l'outil.</p>
+
+  <p><strong>Une équipe qui publie chaque semaine.</strong> WordPress prend l'avantage. Brouillons, rôles, catégories, planification : l'outil a été conçu pour publier, et vous trouverez facilement des personnes qui savent déjà s'en servir.</p>
+
+  <p><strong>Un designer en interne.</strong> Webflow et Framer deviennent très intéressants, car cette personne pourra créer de nouvelles pages elle-même, sans passer par un développeur.</p>
+
+  <h2>Question n° 2 : que récupérez-vous si vous partez ?</h2>
+
+  <p>On choisit un outil en pensant à la mise en ligne, rarement à la sortie. C'est pourtant là que les trois solutions diffèrent le plus.</p>
+
+  <ul>
+    <li><strong>WordPress : vous emportez tout.</strong> Une copie des fichiers et une copie de la base de données suffisent à remonter le site ailleurs. Encore faut-il que ces copies soient exploitables, et j'ai expliqué pourquoi <a href="/blog/sauvegarde-site-wordpress/">beaucoup de sauvegardes WordPress ne se restaurent pas</a>.</li>
+    <li><strong>Webflow : vous emportez une partie.</strong> D'après <a href="https://help.webflow.com/hc/en-us/articles/33961386739347-How-do-I-export-my-Webflow-site-code" target="_blank" rel="noopener">l'aide officielle de Webflow</a>, l'export du code est réservé aux abonnements Workspace. Il ne comprend pas le contenu du CMS, et les formulaires comme la recherche interne cessent de fonctionner hors de la plateforme. Les collections de contenu s'exportent séparément, au format CSV.</li>
+    <li><strong>Framer : vous restez, ou vous reconstruisez.</strong> <a href="https://www.framer.com/help/articles/can-i-export-my-website-to-html-and-self-host-it/" target="_blank" rel="noopener">Framer indique officiellement</a> ne pas proposer d'export du site en HTML pour l'héberger ailleurs. Des outils tiers promettent de le faire, mais je ne bâtirais pas une stratégie d'entreprise là-dessus.</li>
+  </ul>
+
+  <p>Faut-il pour autant éviter Webflow et Framer ? Non. Un site vitrine de quelques pages se reconstruit, et beaucoup d'entreprises refont le leur de toute façon après quelques années. En revanche, si votre site doit accumuler des centaines d'articles qui amènent des clients, la portabilité devient un critère de premier rang.</p>
+
+  <p>Dans tous les cas, gardez le <strong>nom de domaine à votre nom</strong>, sur un compte que vous contrôlez. C'est lui qui vous permet de changer d'outil sans perdre votre adresse ni votre référencement.</p>
+
+  <h2>Le référencement : l'outil compte moins qu'on ne le dit</h2>
+
+  <p>WordPress, Webflow et Framer permettent tous les trois de régler l'essentiel : titres, descriptions, adresses des pages, plan du site. Un site vitrine peut donc se positionner avec chacun d'eux. Ce qui fait la différence, c'est le contenu, la structure et la vitesse d'affichage.</p>
+
+  <p>Deux nuances méritent d'être connues. WordPress donne la main la plus complète sur les réglages techniques, mais un site surchargé d'extensions devient facilement lent. Côté Framer, <a href="https://www.framer.com/guides/wordpress-to-framer-step-by-step/" target="_blank" rel="noopener">son propre guide de migration</a> précise que les redirections ne sont pas incluses dans l'abonnement de base : vérifiez ce point si vous remplacez un site existant, car sans redirections les anciennes adresses mènent à des pages d'erreur.</p>
+
+  <p>Le même raisonnement vaut pour ChatGPT ou Perplexity : ces moteurs citent des pages claires et factuelles, quel que soit l'outil qui les a produites. J'ai détaillé cette logique dans l'article sur <a href="/blog/geo-visibilite-ia-site-web/">la visibilité de votre site dans les réponses des IA</a>.</p>
+
+  <h2>Le coût réel : abonnement ou entretien</h2>
+
+  <p>Comparer le prix d'entrée des trois outils n'a guère de sens, car la dépense ne tombe pas au même endroit.</p>
+
+  <p>Avec <strong>Webflow et Framer</strong>, vous payez un abonnement qui comprend l'hébergement et la maintenance technique. La dépense est prévisible, mais elle dure aussi longtemps que le site, et l'éditeur peut modifier ses formules. Regardez surtout ce qui fait passer au palier supérieur : nombre de pages, d'éléments de contenu, de personnes qui éditent, de langues.</p>
+
+  <p>Avec <strong>WordPress</strong>, le logiciel est gratuit, mais l'hébergement, certaines extensions et surtout l'entretien ne le sont pas. Mises à jour, sauvegardes, surveillance : quelqu'un doit s'en charger. Un WordPress laissé à l'abandon est une cible, et <a href="/blog/nettoyer-site-wordpress-pirate/">nettoyer un site piraté</a> demande bien plus d'efforts que l'entretenir. Si personne ne s'en occupera, c'est un argument sérieux en faveur d'une plateforme gérée.</p>
+
+  <h2>Quand WordPress reste le bon choix</h2>
+
+  <p>On présente parfois WordPress comme une solution dépassée. Je le recommande pourtant sans hésiter dans quatre situations :</p>
+
+  <ul>
+    <li>le blog ou les ressources sont au cœur de votre acquisition de clients ;</li>
+    <li>vous prévoyez une boutique, un espace membre ou des formations en ligne ;</li>
+    <li>vous avez besoin d'une intégration particulière, qui existe déjà sous forme d'extension ;</li>
+    <li>vous tenez à choisir votre hébergeur, par exemple pour maîtriser le lieu de stockage des données.</li>
+  </ul>
+
+  <p>Si vous vous reconnaissez dans cette liste, ma page sur <a href="/services/developpement-wordpress/">la création de sites WordPress et no-code</a> présente ce que je mets en place. À l'inverse, pour cinq pages qui changeront deux fois par an et que personne n'entretiendra, WordPress est souvent plus lourd que nécessaire.</p>
+
+  <h2>Comment décider en cinq étapes</h2>
+
+  <ol>
+    <li><strong>Nommez la personne qui modifiera le site.</strong> Un prénom, pas « l'équipe ».</li>
+    <li><strong>Listez ce que le site devra faire dans deux ans</strong> : blog, vente, réservation, plusieurs langues. Écartez l'outil qui bloque sur un point certain, pas sur une simple hypothèse.</li>
+    <li><strong>Décidez qui assurera l'entretien.</strong> Si la réponse est « personne », retirez WordPress de la liste ou prévoyez un contrat de maintenance.</li>
+    <li><strong>Faites l'essai.</strong> Demandez à la personne de l'étape 1 de modifier un texte et une image dans chaque outil encore en lice. Son ressenti vaut mieux que n'importe quel comparatif, y compris celui-ci.</li>
+    <li><strong>Vérifiez la sortie.</strong> Demandez par écrit ce que vous récupérez en cas de départ, et au nom de qui sont ouverts les comptes.</li>
+  </ol>
+
+  <p>Un dernier point : le choix du prestataire pèse autant que celui de l'outil. Méfiez-vous de celui qui recommande une solution avant d'avoir posé la moindre question. Pour trier les profils, vous pouvez vous appuyer sur mon guide <a href="/blog/freelance-ou-agence-web/">freelance ou agence web</a>.</p>
+
+  <h2>En résumé</h2>
+
+  <p>WordPress convient aux sites qui publient, vendent ou doivent rester portables. Webflow convient aux vitrines sur mesure dont personne ne veut gérer la technique. Framer convient aux petits sites visuels que l'on accepte de reconstruire un jour. La recommandation de Mahefa Tech tient en une phrase : partez de la personne qui fera vivre le site, et l'outil se choisira presque tout seul.</p>
+
+  <h2>FAQ</h2>
+
+  <h3>Quel est le plus simple entre Webflow, Framer et WordPress ?</h3>
+  <p>Framer est généralement le plus simple à prendre en main pour créer un petit site, car son éditeur ressemble à un outil de maquette. Webflow demande plus d'apprentissage, car il suit la logique du HTML et du CSS. WordPress est simple pour publier des textes, mais il demande un entretien régulier.</p>
+
+  <h3>Peut-on passer de Webflow ou Framer à WordPress plus tard ?</h3>
+  <p>Oui, mais il s'agit d'une reconstruction plutôt que d'un transfert. Les textes et les images se récupèrent, tandis que la mise en page et les animations sont à refaire. Pour préserver le référencement, il faut conserver les mêmes adresses de pages ou mettre en place des redirections.</p>
+
+  <h3>WordPress est-il encore un bon choix en 2026 ?</h3>
+  <p>Oui, WordPress reste un bon choix en 2026 pour les sites qui publient souvent, qui vendent en ligne ou qui doivent pouvoir changer d'hébergeur. Il l'est moins pour un petit site vitrine que personne n'entretiendra, car les mises à jour et les sauvegardes sont à la charge du propriétaire.</p>
+
+  <div class="article-cta">
+    <div class="t">Vous hésitez encore entre les trois ?</div>
+    <p>Décrivez-moi votre projet et la personne qui fera vivre le site : je vous dirai quel outil lui correspond, même si ce n'est pas celui que vous aviez en tête. Le premier rendez-vous est gratuit — on étudie votre besoin ensemble.</p>
+    <a href="/?service=wordpress#contact" class="btn-p">Démarrons votre projet ↗</a>
+  </div>
+
+  <div class="author-box">
+    <picture><source srcset="/assets/img/signature-logo.png" type="image/webp"><img src="/assets/img/signature-logo.png" alt="Mahefa Tech"></picture>
+    <div>
+      <div class="n">Mahefa Tech</div>
+      <p>Freelance expert No-Code, WordPress et Go High Level — 7 ans d'expérience, 100+ projets livrés pour des clients en France, au Canada et en Espagne.</p>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="foot-logo">
+    <svg width="28" height="26" viewBox="132 50 96 130" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="180,58 228,85 228,138 180,165 132,138 132,85" fill="#0A2218" stroke="#00C49A" stroke-width="1.5"/>
+      <path d="M150,138 L150,85 L165,108 L180,92 L195,108 L210,85 L210,138" fill="none" stroke="#F5F0E8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span class="foot-logo-name">MAHEFA <span>TECH</span></span>
+  </div>
+  <div class="foot-legal">
+    <a href="/mentions-legales/" data-fr="Mentions légales" data-en="Legal notice">Mentions légales</a>
+    <a href="/politique-confidentialite/" data-fr="Confidentialité" data-en="Privacy">Confidentialité</a>
+    <button type="button" onclick="mtOpenConsent()" data-fr="Cookies" data-en="Cookies">Cookies</button>
+  </div>
+  <span class="foot-copy">© 2026 Mahefa Tech</span>
+  <span class="foot-avail"><span class="dot-blink"></span><span>Disponible · Remote</span></span>
+</footer>
+
+<script src="/assets/main.js"></script>
+</body>
+</html>

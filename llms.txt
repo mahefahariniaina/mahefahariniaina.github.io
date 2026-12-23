@@ -14,6 +14,7 @@
 
 ## Blog
 
+- [Webflow, Framer ou WordPress : lequel choisir ?](https://mahefatech.com/blog/webflow-framer-ou-wordpress/)
 - [Migrer d'ActiveCampaign vers GoHighLevel : le guide](https://mahefatech.com/blog/migrer-activecampaign-vers-gohighlevel/)
 - [GoHighLevel en marque blanche : le guide agences](https://mahefatech.com/blog/gohighlevel-marque-blanche/)
 - [Freelance ou agence web : comment choisir](https://mahefatech.com/blog/freelance-ou-agence-web/)
