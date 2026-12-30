@@ -14,6 +14,7 @@
 
 ## Blog
 
+- [Comment savoir si ChatGPT parle de votre entreprise](https://mahefatech.com/blog/chatgpt-parle-de-mon-entreprise/)
 - [Webflow, Framer ou WordPress : lequel choisir ?](https://mahefatech.com/blog/webflow-framer-ou-wordpress/)
 - [Migrer d'ActiveCampaign vers GoHighLevel : le guide](https://mahefatech.com/blog/migrer-activecampaign-vers-gohighlevel/)
 - [GoHighLevel en marque blanche : le guide agences](https://mahefatech.com/blog/gohighlevel-marque-blanche/)

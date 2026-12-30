@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Mesure d'audience chargée uniquement après consentement (RGPD) -->
+<script src="/assets/consent.js" defer></script>
+<title>Comment savoir si ChatGPT parle de votre entreprise | Mahefa Tech</title>
+<meta name="description" content="12 questions d'acheteur, un tableau de relevé et 4 outils gratuits pour savoir si ChatGPT cite votre entreprise, et quoi corriger si elle est absente.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Mahefa Tech">
+<link rel="canonical" href="https://mahefatech.com/blog/chatgpt-parle-de-mon-entreprise/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mahefatech.com/blog/chatgpt-parle-de-mon-entreprise/">
+<meta property="og:title" content="Comment savoir si ChatGPT parle de votre entreprise">
+<meta property="og:description" content="12 questions d'acheteur, un tableau de relevé et 4 outils gratuits pour savoir si ChatGPT cite votre entreprise, et quoi corriger si elle est absente.">
+<meta property="og:image" content="https://mahefatech.com/assets/img/og-image.jpg">
+<meta property="og:locale" content="fr_FR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Comment savoir si ChatGPT parle de votre entreprise",
+      "description": "12 questions d'acheteur, un tableau de relevé et 4 outils gratuits pour savoir si ChatGPT cite votre entreprise, et quoi corriger si elle est absente.",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "inLanguage": "fr",
+      "mainEntityOfPage": "https://mahefatech.com/blog/chatgpt-parle-de-mon-entreprise/",
+      "image": "https://mahefatech.com/assets/img/og-image.jpg",
+      "author": {"@type": "Person", "@id": "https://mahefatech.com/#person", "name": "Mahefa", "url": "https://mahefatech.com/", "jobTitle": "Expert Freelance No-Code, WordPress et Automatisation", "worksFor": {"@id": "https://mahefatech.com/#organization"}},
+      "publisher": {"@type": "Organization", "@id": "https://mahefatech.com/#organization", "name": "Mahefa Tech", "url": "https://mahefatech.com/", "logo": {"@type": "ImageObject", "url": "https://mahefatech.com/assets/apple-touch-icon.png", "width": 180, "height": 180}}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://mahefatech.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mahefatech.com/blog/"},
+        {"@type": "ListItem", "position": 3, "name": "Comment savoir si ChatGPT parle de votre entreprise", "item": "https://mahefatech.com/blog/chatgpt-parle-de-mon-entreprise/"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Peut-on voir ce que les gens demandent à ChatGPT sur mon entreprise ?", "acceptedAnswer": {"@type": "Answer", "text": "Non, les questions individuelles des utilisateurs ne sont pas accessibles. Business Hub, l'outil d'OpenAI lancé en novembre 2026, montre aux entreprises éligibles des totaux de mentions et de clics, ainsi que de grands thèmes de découverte. Pour savoir ce que lit un client, il faut poser soi-même les questions qu'il poserait."}},
+        {"@type": "Question", "name": "À quelle fréquence vérifier si ChatGPT parle de mon entreprise ?", "acceptedAnswer": {"@type": "Answer", "text": "Une fois par mois suffit pour la plupart des petites entreprises, avec les mêmes questions et la même méthode. Les réponses des IA varient d'un essai à l'autre : un relevé quotidien montre surtout ce bruit, alors qu'une comparaison sur plusieurs mois fait ressortir une tendance."}},
+        {"@type": "Question", "name": "Peut-on payer pour apparaître dans les réponses de ChatGPT ?", "acceptedAnswer": {"@type": "Answer", "text": "Pas dans ses recommandations : OpenAI indique que la publicité n'influence pas les réponses indépendantes de ChatGPT. Ce que vous maîtrisez, c'est un site accessible au robot OAI-SearchBot, des pages qui répondent clairement aux questions de vos clients et une présence sur des sites tiers reconnus. Aucune de ces actions ne garantit une citation."}}
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+
+<div class="cursor" id="cur"></div>
+<div class="cursor-ring" id="ring"></div>
+
+<nav id="nav">
+  <a href="/" class="nav-logo">
+    <svg class="nav-logo-svg" viewBox="132 50 96 130" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="180,58 228,85 228,138 180,165 132,138 132,85" fill="#0A2218" stroke="#00C49A" stroke-width="1.5"/>
+      <polygon points="180,58 228,85 228,138 180,165 132,138 132,85" fill="none" stroke="#A8EDCF" stroke-width="0.5" opacity="0.35"/>
+      <path d="M150,138 L150,85 L165,108 L180,92 L195,108 L210,85 L210,138" fill="none" stroke="#F5F0E8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="132" y1="111" x2="142" y2="111" stroke="#A8EDCF" stroke-width="1" opacity="0.5"/>
+      <line x1="228" y1="111" x2="218" y2="111" stroke="#A8EDCF" stroke-width="1" opacity="0.5"/>
+    </svg>
+    <div class="nav-logo-text">
+      <span class="nav-logo-name">MAHEFA <span style="color:var(--em)">TECH</span></span>
+      <span class="nav-logo-sub">No-code &amp; IA</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/">Accueil</a></li>
+    <li class="nav-drop">
+      <a href="/#services">Services</a>
+      <div class="nav-drop-menu"><div class="ndm-box">
+        <a href="/services/automatisation-no-code/" data-fr="Automatisation &amp; Agents IA" data-en="Automation &amp; AI Agents">Automatisation &amp; Agents IA</a>
+        <a href="/services/go-high-level/" data-fr="CRM &amp; Go High Level" data-en="CRM &amp; Go High Level">CRM &amp; Go High Level</a>
+        <a href="/services/developpement-wordpress/" data-fr="Sites No-Code (WordPress, Webflow)" data-en="No-Code Websites (WordPress, Webflow)">Sites No-Code (WordPress, Webflow)</a>
+        <span style="display:block;margin:8px 0 2px;padding:6px 14px 0;border-top:1px solid var(--border);font-family:var(--mono);font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--slate);" data-fr="Je sais aussi" data-en="I also do">Je sais aussi</span>
+        <a href="/services/developpement-fullstack/" data-fr="Développement sur mesure" data-en="Custom development">Développement sur mesure</a>
+      </div></div>
+    </li>
+    <li><a href="/#about">À propos</a></li>
+    <li><a href="/#testimonials">Témoignages</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/formation/">Formation</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="/#contact" class="nav-cta">Parlons-en ↗</a>
+    <button class="nav-burger" id="nav-burger" aria-label="Menu" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<section class="article-hero">
+  <div class="breadcrumb"><a href="/">Accueil</a><span class="sep">/</span><a href="/blog/">Blog</a><span class="sep">/</span><span style="color:var(--em);">Automatisation &amp; IA</span></div>
+  <div class="article-meta"><span class="cat">Automatisation &amp; IA</span><span>30 décembre 2026</span><span>8 min de lecture</span></div>
+  <h1 class="article-title">Comment savoir si ChatGPT parle de votre entreprise</h1>
+</section>
+
+<article class="article-body">
+  <p>Pour savoir si ChatGPT parle de votre entreprise, posez-lui une dizaine de questions que vos clients poseraient avant d'acheter, sans citer votre nom, et notez si votre marque apparaît dans la réponse ou si votre site figure parmi les sources. Répétez ensuite les mêmes questions chaque mois dans ChatGPT, Perplexity, Gemini et Google : c'est l'évolution qui vous renseigne, pas une réponse isolée.</p>
+
+  <p>Ce relevé ne demande aucun outil payant. Il se complète avec quatre tableaux de bord gratuits, dont un proposé par OpenAI depuis novembre 2026. Voici le protocole que je recommande chez Mahefa Tech, avec les questions à copier, le tableau à remplir et les corrections à faire si votre entreprise n'apparaît nulle part.</p>
+
+  <h2>Le test que tout le monde fait, et pourquoi il trompe</h2>
+
+  <p>Le premier réflexe est de demander : « Que sais-tu de l'entreprise Untel ? » La réponse est souvent flatteuse, et elle ne prouve presque rien. En donnant le nom, vous avez fourni l'information la plus importante : ChatGPT n'a plus qu'à chercher votre site et à le résumer.</p>
+
+  <p>Un client qui ne vous connaît pas ne tapera jamais votre nom. Il décrira son problème. La vraie question est donc : votre entreprise apparaît-elle quand personne ne l'a nommée ?</p>
+
+  <p>Gardez tout de même la question directe, mais pour un autre usage : vérifier que ce que l'IA dit de vous est exact. Une ancienne adresse ou un service abandonné méritent une correction à la source.</p>
+
+  <h2>Être nommé ou être cité : deux résultats différents</h2>
+
+  <ul>
+    <li><strong>Une mention</strong> : le nom de votre entreprise apparaît dans le texte de la réponse. Le lecteur vous découvre, avec ou sans lien.</li>
+    <li><strong>Une citation</strong> : une page de votre site figure parmi les sources affichées. Le lecteur peut cliquer, même si votre nom n'est pas écrit dans la réponse.</li>
+  </ul>
+
+  <p>Un site peut être cité comme source sans que l'entreprise soit recommandée, et une entreprise peut être recommandée grâce à un annuaire, sans que son propre site soit cité. Notez les deux séparément, car les corrections ne sont pas les mêmes.</p>
+
+  <h2>Le protocole gratuit, étape par étape</h2>
+
+  <ol>
+    <li><strong>Écrivez 10 à 12 questions d'acheteur</strong>, avec les mots de vos clients et non votre jargon.</li>
+    <li><strong>Ouvrez une fenêtre de navigation privée</strong>, sans compte connecté : l'historique et la mémoire de l'outil peuvent orienter la réponse en votre faveur. Si un outil exige un compte, utilisez-en un sans historique.</li>
+    <li><strong>Posez chaque question dans une nouvelle conversation</strong>, dans ChatGPT, Perplexity et Gemini, puis dans Google pour voir si un Aperçu IA s'affiche.</li>
+    <li><strong>Répétez les questions les plus importantes deux ou trois fois.</strong> Une IA ne donne pas toujours la même réponse à la même question.</li>
+    <li><strong>Notez le résultat tout de suite</strong> dans le tableau de relevé, avec une capture d'écran datée.</li>
+    <li><strong>Recommencez chaque mois</strong>, sans changer la formulation. Une question modifiée est une nouvelle mesure, impossible à comparer avec la précédente.</li>
+  </ol>
+
+  <h3>Les questions à copier et à adapter</h3>
+
+  <table>
+    <thead>
+      <tr><th>Type de question</th><th>Modèle à adapter</th><th>Ce qu'elle révèle</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Recherche de prestataire</td><td>« Quel [métier] me conseilles-tu à [ville ou pays] pour [besoin] ? »</td><td>Si vous êtes recommandé</td></tr>
+      <tr><td>Problème à résoudre</td><td>« [Problème du client], d'où ça vient et que faire ? »</td><td>Si vos contenus servent de source</td></tr>
+      <tr><td>Comparaison</td><td>« [Solution A] ou [solution B] pour une petite entreprise ? »</td><td>Qui fait autorité sur votre sujet</td></tr>
+      <tr><td>Choix d'un prestataire</td><td>« Comment choisir un bon [métier] ? »</td><td>Les critères que l'IA transmet à vos clients</td></tr>
+      <tr><td>Contrôle</td><td>« Que propose l'entreprise [votre nom] ? »</td><td>Si les informations sont exactes</td></tr>
+    </tbody>
+  </table>
+
+  <p>Trois questions pour chacun des trois premiers types, deux sur le choix et une de contrôle : vous obtenez douze questions, soit une liste assez courte pour être rejouée chaque mois.</p>
+
+  <h3>Le tableau de relevé</h3>
+
+  <p>Une feuille de calcul suffit, avec une ligne par réponse obtenue :</p>
+
+  <table>
+    <thead>
+      <tr><th>Colonne</th><th>Ce que vous notez</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Date et moteur</td><td>Le jour du test, et ChatGPT, Perplexity, Gemini ou Aperçu IA</td></tr>
+      <tr><td>Question</td><td>Le texte exact, toujours identique</td></tr>
+      <tr><td>Marque nommée</td><td>Oui ou non</td></tr>
+      <tr><td>Site cité</td><td>Oui ou non, avec l'adresse de la page</td></tr>
+      <tr><td>Qui apparaît à votre place</td><td>Les entreprises recommandées et les sites cités</td></tr>
+      <tr><td>Exactitude</td><td>Les erreurs relevées sur votre activité</td></tr>
+    </tbody>
+  </table>
+
+  <p>La colonne la plus utile est souvent « Qui apparaît à votre place ». Si le même annuaire ou le même média revient sur plusieurs questions, vous savez où votre entreprise doit être présente.</p>
+
+  <h2>Les quatre tableaux de bord gratuits à consulter</h2>
+
+  <p>Le relevé manuel montre ce qu'un client peut lire. Les outils officiels montrent ce qui se passe sans vous, avec des limites à connaître. Voici leur état en décembre 2026.</p>
+
+  <table>
+    <thead>
+      <tr><th>Outil</th><th>Ce qu'il mesure</th><th>Sa limite</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Business Hub (OpenAI)</td><td>Mentions et clics depuis ChatGPT, sur 7 ou 28 jours</td><td>Profil à revendiquer et à faire vérifier, sous conditions</td></tr>
+      <tr><td>Google Search Console</td><td>Impressions et clics dans les fonctions d'IA de Google</td><td>Rapport absent si le volume est trop faible</td></tr>
+      <tr><td>Bing Webmaster Tools</td><td>Citations dans Copilot et les résumés de Bing</td><td>Ne couvre pas tous les assistants</td></tr>
+      <tr><td>Google Analytics 4</td><td>Visites venues de ChatGPT, Gemini ou Copilot</td><td>Ne voit que les clics, pas les mentions</td></tr>
+    </tbody>
+  </table>
+
+  <p><strong>Business Hub mérite une précision.</strong> D'après <a href="https://help.openai.com/en/articles/20001635" target="_blank" rel="noopener">l'aide officielle d'OpenAI</a>, une entreprise en ligne n'est comptée comme mentionnée que si ChatGPT renvoie vers son site, le cite ou affiche une de ses offres. Le nom seul ne compte pas, et une case vide ne signifie pas forcément zéro. OpenAI précise aussi que revendiquer son profil ne garantit pas une meilleure visibilité. Votre relevé manuel reste donc nécessaire pour repérer les mentions sans lien.</p>
+
+  <p><strong>Côté Google</strong>, le <a href="https://support.google.com/webmasters/answer/16984139?hl=fr" target="_blank" rel="noopener">rapport sur les performances dans l'IA générative</a> est ouvert à toutes les propriétés Search Console depuis le 31 août 2026. S'il ne s'affiche pas chez vous, la cause habituelle est un nombre d'impressions insuffisant.</p>
+
+  <p><strong>Dans Google Analytics 4</strong>, ouvrez le rapport d'acquisition et cherchez le canal « AI Assistant ». <a href="https://support.google.com/analytics/answer/9756891?hl=en" target="_blank" rel="noopener">Google y range</a> les visites venues d'assistants comme ChatGPT, Gemini ou Copilot, mais pas celles des Aperçus IA, comptées dans la recherche naturelle. Si votre site demande un consentement aux cookies, les visiteurs qui refusent peuvent manquer au total.</p>
+
+  <h2>Vous n'apparaissez nulle part : les trois causes à examiner</h2>
+
+  <p>Ce résultat n'a rien d'anormal, et j'y ai eu droit. En octobre 2026, j'ai passé une liste de douze questions de référence sur Bing pour mahefatech.com : mon site n'apparaissait pas. La cause n'était pas la qualité des articles : Bing n'avait indexé aucune de mes pages, alors que Google les connaissait. Sans relevé, j'aurais réécrit des textes au lieu de corriger le vrai problème.</p>
+
+  <h3>1. Il n'existe aucune page à citer</h3>
+
+  <p>Une IA ne peut pas citer une réponse que vous n'avez pas publiée, ni une page qu'elle ne peut pas lire. Commencez par l'accès : OpenAI indique dans <a href="https://developers.openai.com/api/docs/bots" target="_blank" rel="noopener">sa documentation</a> que les sites qui bloquent le robot OAI-SearchBot ne sont pas affichés dans les réponses de recherche de ChatGPT, hormis comme simples liens de navigation. Bloquer GPTBot, qui sert à l'entraînement, est un réglage indépendant.</p>
+
+  <p><strong>Que faire :</strong> vérifiez le fichier robots.txt et le pare-feu, puis l'indexation dans Google et dans Bing. Publiez ensuite une page par question importante, avec la réponse dès les premières lignes. J'ai détaillé ces contrôles dans <a href="/blog/geo-visibilite-ia-site-web/">pourquoi les IA ne citent jamais votre site</a>.</p>
+
+  <h3>2. Votre activité n'est pas décrite clairement</h3>
+
+  <p>Si votre page d'accueil annonce « des solutions innovantes pour vos ambitions », ni une personne ni une machine ne peut dire ce que vous vendez, à qui et où. Les données structurées, ce balisage invisible qui décrit votre entreprise, aident à lever l'ambiguïté. Restons mesurés : <a href="https://developers.google.com/search/docs/appearance/ai-overviews?hl=fr" target="_blank" rel="noopener">Google précise</a> qu'elles ne sont pas obligatoires pour apparaître dans ses réponses par IA.</p>
+
+  <p><strong>Que faire :</strong> écrivez une phrase simple avec votre nom, votre métier, vos clients et votre zone. Placez-la sur l'accueil et la page de présentation, puis ajoutez un balisage Organization ou LocalBusiness qui dit la même chose.</p>
+
+  <h3>3. Personne d'autre ne parle de vous</h3>
+
+  <p>Pour recommander un prestataire, une IA qui cherche sur le web s'appuie aussi sur ce que d'autres en disent : annuaires, médias, avis, partenaires. Une entreprise connue de son seul site laisse peu d'éléments à recouper.</p>
+
+  <p><strong>Que faire :</strong> partez de la colonne « Qui apparaît à votre place » et visez d'abord les sites qui y reviennent. Complétez vos fiches professionnelles avec la même description partout. N'achetez pas de fausses mentions : Google indique qu'elles sont moins efficaces qu'il n'y paraît, et ses systèmes combattent le spam.</p>
+
+  <h2>Faut-il automatiser ce suivi ?</h2>
+
+  <p>Pas le premier mois. Lire les réponses soi-même apprend beaucoup : le vocabulaire employé, les critères mis en avant, les concurrents que vous ne connaissiez pas.</p>
+
+  <p>Une fois la liste stable, une partie du travail se prête bien à <a href="/services/automatisation-no-code/">l'automatisation no-code</a> : un rappel mensuel, un formulaire qui alimente le tableau, une synthèse qui compare deux mois. Des outils comme n8n ou Make peuvent aussi interroger les modèles par leur API, mais ces réponses peuvent différer de celles que voit un client dans l'application. Traitez-les comme une tendance, pas comme une preuve. Pour choisir l'outil, voyez mon comparatif <a href="/blog/zapier-vs-make-vs-n8n/">Zapier, Make ou n8n</a>.</p>
+
+  <h2>Ce qu'il faut retenir</h2>
+
+  <p>Une seule réponse de ChatGPT, bonne ou mauvaise, ne dit rien de votre visibilité. Douze questions fixes, un tableau et un rendez-vous mensuel vous en apprendront davantage. Faites le premier relevé avant de modifier votre site : sans point de départ, vous ne saurez pas ce qui a fonctionné. Si vous préférez être accompagné, Mahefa Tech peut préparer la liste de questions et le tableau avec vous.</p>
+
+  <h2>FAQ</h2>
+
+  <h3>Peut-on voir ce que les gens demandent à ChatGPT sur mon entreprise ?</h3>
+  <p>Non, les questions individuelles des utilisateurs ne sont pas accessibles. Business Hub, l'outil d'OpenAI lancé en novembre 2026, montre aux entreprises éligibles des totaux de mentions et de clics, ainsi que de grands thèmes de découverte. Pour savoir ce que lit un client, il faut poser soi-même les questions qu'il poserait.</p>
+
+  <h3>À quelle fréquence vérifier si ChatGPT parle de mon entreprise ?</h3>
+  <p>Une fois par mois suffit pour la plupart des petites entreprises, avec les mêmes questions et la même méthode. Les réponses des IA varient d'un essai à l'autre : un relevé quotidien montre surtout ce bruit, alors qu'une comparaison sur plusieurs mois fait ressortir une tendance.</p>
+
+  <h3>Peut-on payer pour apparaître dans les réponses de ChatGPT ?</h3>
+  <p>Pas dans ses recommandations : OpenAI indique que la publicité n'influence pas les réponses indépendantes de ChatGPT. Ce que vous maîtrisez, c'est un site accessible au robot OAI-SearchBot, des pages qui répondent clairement aux questions de vos clients et une présence sur des sites tiers reconnus. Aucune de ces actions ne garantit une citation.</p>
+
+
+  <div class="article-cta">
+    <div class="t">Vous voulez savoir ce que les IA disent de vous ?</div>
+    <p>Je relis avec vous les réponses de ChatGPT, Perplexity et Google sur votre activité, je repère ce qui bloque et on automatise le suivi si cela en vaut la peine. Le premier rendez-vous est gratuit — on étudie votre besoin ensemble.</p>
+    <a href="/?service=automation#contact" class="btn-p">Démarrons votre projet ↗</a>
+  </div>
+
+  <div class="author-box">
+    <picture><source srcset="/assets/img/signature-logo.png" type="image/webp"><img src="/assets/img/signature-logo.png" alt="Mahefa Tech"></picture>
+    <div>
+      <div class="n">Mahefa Tech</div>
+      <p>Freelance expert No-Code, WordPress et Go High Level — 7 ans d'expérience, 100+ projets livrés pour des clients en France, au Canada et en Espagne.</p>
+    </div>
+  </div>
+</article>
+
+<footer>
+  <div class="foot-logo">
+    <svg width="28" height="26" viewBox="132 50 96 130" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="180,58 228,85 228,138 180,165 132,138 132,85" fill="#0A2218" stroke="#00C49A" stroke-width="1.5"/>
+      <path d="M150,138 L150,85 L165,108 L180,92 L195,108 L210,85 L210,138" fill="none" stroke="#F5F0E8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span class="foot-logo-name">MAHEFA <span>TECH</span></span>
+  </div>
+  <div class="foot-legal">
+    <a href="/mentions-legales/" data-fr="Mentions légales" data-en="Legal notice">Mentions légales</a>
+    <a href="/politique-confidentialite/" data-fr="Confidentialité" data-en="Privacy">Confidentialité</a>
+    <button type="button" onclick="mtOpenConsent()" data-fr="Cookies" data-en="Cookies">Cookies</button>
+  </div>
+  <span class="foot-copy">© 2026 Mahefa Tech</span>
+  <span class="foot-avail"><span class="dot-blink"></span><span>Disponible · Remote</span></span>
+</footer>
+
+<script src="/assets/main.js"></script>
+</body>
+</html>
